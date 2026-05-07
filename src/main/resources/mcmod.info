@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "description": "Seraph-style team color hitboxes for Minecraft PvP",
+    "version": "${version}",
+    "mcversion": "${mcVersionStr}",
+    "url": "https://github.com/ilyloxz/team-color-hitbox",
+    "updateUrl": "",
+    "authorList": [
+      "ilyloxz"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
